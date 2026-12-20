@@ -36,7 +36,8 @@ SQLD · ADsP · AWS Certified AI Practitioner · AZ-900
   내 역할: 구현 (발표와 보고서는 팀원 담당).
 - [Lesen für Studenten](https://github.com/GHLee1016/Lesen-Fuer-Studenten)
   웹캠 시선으로 독일어 읽기 과정을 보여 주는 읽기 연습 도구. FastAPI, Supabase Postgres, Playwright E2E.
-  내 역할: 구현 (수업 팀 프로젝트, 발표와 보고서는 팀원 담당).
+  수업 팀 프로젝트로 시작해 이후 혼자 재설계: 서버 시선 추정 제거, 체류 시간 기반 점수, 메모리 저장을 Postgres로 교체, 테스트 자동화(pytest 58개).
+  내 역할: 수업에서는 구현(발표와 보고서는 팀원 담당), 재설계는 단독.
 
 ## 관심 직무
 
