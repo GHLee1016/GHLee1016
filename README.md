@@ -17,7 +17,7 @@ SQLD · ADsP · AWS Certified AI Practitioner · AZ-900
   내 역할: 선행 연구 조사, 방법 제안, 4 vCPU 속도 측정, 본선 Q&A.
 - [FINTEL](https://github.com/GHLee1016/FINTEL)
   3개 시장 실현변동성 예측, 전통 금융모형·ML·DL·앙상블 비교. 평온기 앙상블 평균 QLIKE 0.0165, GARCH 0.1526.
-  내 역할: ML 모형(Elastic Net·XGBoost) 구현·평가, 데이터셋 구조화.
+  내 역할: ML 모형(Elastic Net·XGBoost)과 DL 모형(1D-CNN·TCN) 구현·평가, 데이터셋 구조화.
 - [청약 유튜브 댓글 분류](https://github.com/GHLee1016/Cheongyak_analyze)
   댓글 1,045개를 LLM으로 분류하고 Cohen's κ로 검증, 수집부터 Supabase 적재·대시보드까지 구현.
 - [TickerTaka](https://github.com/TickerTaka/TickerTaka-backend)
